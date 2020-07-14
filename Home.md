@@ -1,1 +1,17 @@
-https://github.com/altendky/qtrio/pull/1
+External issues reported and code submitted because of working on QTrio:
+
+- https://bugreports.qt.io/browse/PYSIDE-1313
+- https://github.com/python-trio/trio/pull/1615
+- https://github.com/python-trio/trio/pull/1616
+- https://github.com/spyder-ide/qtpy/pull/214
+- https://github.com/spyder-ide/qtpy/pull/215
+- https://github.com/python-trio/trio/pull/1631
+- https://github.com/python-trio/trio/pull/1658
+- https://github.com/python-trio/trio/pull/1662
+- https://github.com/python-trio/cookiecutter-trio/pull/20
+- https://github.com/spyder-ide/qtpy/pull/217
+- https://github.com/stlehmann/PyQt5-stubs/pull/51
+- https://github.com/twisted/towncrier/pull/271
+- https://bugreports.qt.io/browse/PYSIDE-1347
+- https://www.riverbankcomputing.com/pipermail/pyqt/2020-July/043064.html
+- https://github.com/Czaki/sphinx-qt-documentation/pull/8
