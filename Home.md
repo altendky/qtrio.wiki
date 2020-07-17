@@ -1,6 +1,7 @@
 External issues reported and code submitted because of working on QTrio:
 
 - https://bugreports.qt.io/browse/PYSIDE-1313
+- https://bugreports.qt.io/browse/PYSIDE-1334
 - https://github.com/python-trio/trio/pull/1615
 - https://github.com/python-trio/trio/pull/1616
 - https://github.com/spyder-ide/qtpy/pull/214
