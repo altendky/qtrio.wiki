@@ -16,3 +16,4 @@ External issues reported and code submitted because of working on QTrio:
 - https://bugreports.qt.io/browse/PYSIDE-1347
 - https://www.riverbankcomputing.com/pipermail/pyqt/2020-July/043064.html
 - https://github.com/Czaki/sphinx-qt-documentation/pull/8
+- https://github.com/pytest-dev/pytest-timeout/pull/70
