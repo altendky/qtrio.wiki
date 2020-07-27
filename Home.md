@@ -19,3 +19,4 @@ External issues reported and code submitted because of working on QTrio:
 - https://github.com/pytest-dev/pytest-timeout/pull/70
 - https://github.com/micheles/decorator/issues/90
 - https://github.com/micheles/decorator/issues/39
+- https://github.com/sphinx-doc/sphinx/issues/8008
