@@ -21,3 +21,4 @@ External issues reported and code submitted because of working on QTrio:
 - https://github.com/micheles/decorator/issues/39
 - https://github.com/sphinx-doc/sphinx/issues/8008
 - https://github.com/sphinx-doc/sphinx/issues/8015
+- https://github.com/pypa/warehouse/issues/8330
