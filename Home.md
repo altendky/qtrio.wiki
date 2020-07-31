@@ -23,3 +23,4 @@ External issues reported and code submitted because of working on QTrio:
 - https://github.com/sphinx-doc/sphinx/issues/8015
 - https://github.com/pypa/warehouse/issues/8330
 - https://community.codecov.io/t/codecov-reporting-old-coverage-data-for-new-builds-in-a-pr/1814
+- https://github.com/nedbat/coveragepy/issues/1015
