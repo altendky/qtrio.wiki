@@ -25,6 +25,8 @@ External issues reported and code submitted because of working on QTrio:
 - https://community.codecov.io/t/codecov-reporting-old-coverage-data-for-new-builds-in-a-pr/1814
 - https://github.com/pytest-dev/pytest-qt/issues/311
 - https://github.com/pytest-dev/pytest/issues/7623
+- https://www.riverbankcomputing.com/pipermail/pyqt/2020-August/043086.html
+- https://github.com/python/mypy/issues/9281
 
 Invalid:
 - https://github.com/nedbat/coveragepy/issues/1015
