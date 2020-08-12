@@ -27,6 +27,7 @@ External issues reported and code submitted because of working on QTrio:
 - https://github.com/pytest-dev/pytest/issues/7623
 - https://www.riverbankcomputing.com/pipermail/pyqt/2020-August/043086.html
 - https://github.com/python/mypy/issues/9281
+- https://github.com/Czaki/sphinx-qt-documentation/issues/10
 
 Invalid:
 - https://github.com/nedbat/coveragepy/issues/1015
