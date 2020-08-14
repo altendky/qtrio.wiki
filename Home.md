@@ -31,3 +31,4 @@ External issues reported and code submitted because of working on QTrio:
 
 Invalid:
 - https://github.com/nedbat/coveragepy/issues/1015
+- https://github.com/sphinx-doc/sphinx/issues/8124
