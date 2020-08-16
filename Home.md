@@ -29,6 +29,7 @@ External issues reported and code submitted because of working on QTrio:
 - https://github.com/python/mypy/issues/9281
 - https://github.com/Czaki/sphinx-qt-documentation/issues/10
 - https://github.com/sphinx-doc/sphinx/issues/8127
+- https://github.com/david-yan/sphinx-autodoc-typehints/pull/1
 
 Invalid:
 - https://github.com/nedbat/coveragepy/issues/1015
