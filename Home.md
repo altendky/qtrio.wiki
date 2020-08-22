@@ -32,6 +32,7 @@ External issues reported and code submitted because of working on QTrio:
 - https://github.com/david-yan/sphinx-autodoc-typehints/pull/1
 - https://github.com/sphinx-doc/sphinx/issues/8136
 - https://github.com/python/typing/pull/748
+- https://github.com/python-trio/pytest-trio/pull/98
 
 Invalid:
 - https://github.com/nedbat/coveragepy/issues/1015
