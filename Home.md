@@ -37,6 +37,10 @@ External issues reported and code submitted because of working on QTrio:
 - https://github.com/python-trio/pytest-trio/pull/100
 - https://github.com/python-trio/pytest-trio/pull/101
 - https://github.com/python-trio/pytest-trio/pull/102
+- https://github.com/stlehmann/PyQt5-stubs/pull/56
+- https://github.com/stlehmann/PyQt5-stubs/pull/57
+- https://bugreports.qt.io/browse/PYSIDE-1318
+- https://bugreports.qt.io/browse/PYSIDE-1383
 
 Invalid:
 - https://github.com/nedbat/coveragepy/issues/1015
