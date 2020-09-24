@@ -51,7 +51,31 @@ External issues reported and code submitted because of working on QTrio:
 - https://github.com/stlehmann/PyQt5-stubs/pull/65
 - https://github.com/stlehmann/PyQt5-stubs/pull/66
 - https://bugreports.qt.io/browse/PYSIDE-1385
+- https://github.com/stlehmann/PyQt5-stubs/pull/51
+- https://github.com/stlehmann/PyQt5-stubs/pull/54
+- https://github.com/stlehmann/PyQt5-stubs/pull/57
+- https://github.com/stlehmann/PyQt5-stubs/pull/62
+- https://github.com/stlehmann/PyQt5-stubs/pull/63
+- https://github.com/stlehmann/PyQt5-stubs/pull/64
+- https://github.com/stlehmann/PyQt5-stubs/pull/65
+- https://github.com/stlehmann/PyQt5-stubs/pull/66
+- https://github.com/stlehmann/PyQt5-stubs/pull/67
+- https://github.com/stlehmann/PyQt5-stubs/pull/70
+- https://github.com/stlehmann/PyQt5-stubs/pull/71
+- https://github.com/stlehmann/PyQt5-stubs/pull/77
+- https://github.com/stlehmann/PyQt5-stubs/pull/56
+- https://github.com/stlehmann/PyQt5-stubs/pull/58
+- https://github.com/stlehmann/PyQt5-stubs/pull/59
+- https://github.com/stlehmann/PyQt5-stubs/pull/73
+- https://github.com/stlehmann/PyQt5-stubs/pull/75
+- https://github.com/stlehmann/PyQt5-stubs/pull/76
+- https://github.com/stlehmann/PyQt5-stubs/pull/77
+- https://github.com/stlehmann/PyQt5-stubs/pull/78
+- https://github.com/giampaolo/psutil/issues/1820
 
 Invalid:
 - https://github.com/nedbat/coveragepy/issues/1015
 - https://github.com/sphinx-doc/sphinx/issues/8124
+- https://github.com/stlehmann/PyQt5-stubs/pull/61
+- https://github.com/stlehmann/PyQt5-stubs/pull/72
+- https://github.com/stlehmann/PyQt5-stubs/pull/74
