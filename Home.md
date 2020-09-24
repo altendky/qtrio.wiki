@@ -73,7 +73,6 @@ External issues reported and code submitted because of working on QTrio:
 - https://github.com/stlehmann/PyQt5-stubs/pull/77
 - https://github.com/stlehmann/PyQt5-stubs/pull/78
 - https://github.com/stlehmann/PyQt5-stubs/issues/80
-- https://github.com/giampaolo/psutil/issues/1820
 
 Invalid:
 - https://github.com/nedbat/coveragepy/issues/1015
