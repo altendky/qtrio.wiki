@@ -72,7 +72,20 @@ External issues reported and code submitted because of working on QTrio:
 - https://github.com/stlehmann/PyQt5-stubs/pull/76
 - https://github.com/stlehmann/PyQt5-stubs/pull/77
 - https://github.com/stlehmann/PyQt5-stubs/pull/78
+- https://github.com/stlehmann/PyQt5-stubs/pull/79
+- https://github.com/stlehmann/PyQt5-stubs/pull/81
+- https://github.com/stlehmann/PyQt5-stubs/pull/82
+- https://github.com/stlehmann/PyQt5-stubs/pull/83
+- https://github.com/stlehmann/PyQt5-stubs/pull/84
+- https://github.com/stlehmann/PyQt5-stubs/pull/85
+- https://github.com/stlehmann/PyQt5-stubs/pull/86
+- https://github.com/stlehmann/PyQt5-stubs/pull/87
+- https://github.com/stlehmann/PyQt5-stubs/pull/88
+- https://github.com/stlehmann/PyQt5-stubs/pull/89
+- https://github.com/stlehmann/PyQt5-stubs/pull/92
+- https://github.com/stlehmann/PyQt5-stubs/pull/93
 - https://github.com/stlehmann/PyQt5-stubs/issues/80
+- https://github.com/python/mypy/issues/9506
 
 Invalid:
 - https://github.com/nedbat/coveragepy/issues/1015
